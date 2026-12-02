@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IETF → OpenType language tag probe</title>
+<style>
+@font-face{font-family:LangProbe;src:url(data:font/ttf;base64,__FONT_B64__) format("truetype")}
+:root{color-scheme:light dark;--bg:#fff;--fg:#1d1d1f;--mut:#6b6b70;--line:#d8d8de;--ok:#e6f4ea;--alt:#fff4d6;--bad:#fde4e4}
+@media(prefers-color-scheme:dark){:root{--bg:#161618;--fg:#ececf0;--mut:#9a9aa2;--line:#34343a;--ok:#16301f;--alt:#3a3114;--bad:#431c1c}}
+body{margin:0;font:14px/1.45 system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--fg)}
+main{max-width:1250px;margin:0 auto;padding:18px}
+h1{font-size:20px;margin:0 0 4px}.mut{color:var(--mut)}small{color:var(--mut);font-weight:400}
+.card{border:1px solid var(--line);border-radius:8px;padding:12px;margin:12px 0}
+textarea{width:100%;height:150px;font:13px ui-monospace,Menlo,Consolas,monospace;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:6px;box-sizing:border-box}
+input[type=text],select{background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:4px 6px}
+button,label.btn{font:inherit;border:1px solid var(--line);background:transparent;color:var(--fg);border-radius:6px;padding:4px 10px;cursor:pointer;display:inline-block}
+button:hover,label.btn:hover{background:var(--line)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0}
+table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid var(--line);padding:3px 8px;text-align:left;vertical-align:top}
+th{position:sticky;top:0;background:var(--bg)}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+td.ok{background:var(--ok)}td.alt{background:var(--alt)}td.bad{background:var(--bad)}
+#probehost{position:absolute;left:-99999px;top:0;font:100px/1 LangProbe;white-space:pre}
+#probehost .p{display:inline-block;font-family:LangProbe;font-size:100px;margin:0;padding:0;letter-spacing:0}
+ul{margin:4px 0 4px 18px;padding:0}
+#fontcard.drag{outline:3px dashed #3b82f6;outline-offset:-3px;background:rgba(59,130,246,.08)}
+tr.scr td{background:var(--line)}.warnb{background:var(--alt);border-radius:4px;padding:0 5px;font-size:12px}.small{font-size:12px}details{margin:4px 0}h3{margin:6px 0}h4{margin:12px 0 2px}
+</style></head><body><main>
+<h1>IETF (HTML <code>lang</code>) → OpenType language-system tag</h1>
+<div class="mut">Compares what <b>HarfBuzz's own mapping function</b> returns with what <b>this browser's shaper</b> actually selects (Safari = Core Text; Chrome / Edge / Firefox = HarfBuzz), and with Core Text results imported from the Swift tool. <span id="hbver"></span></div>
+
+<div class="card">
+<b>How the probe works.</b> An embedded font (<span id="nprobe"></span>) has a <code>locl</code> rule for every OpenType language tag. Each rule substitutes a glyph whose advance width encodes that tag. A <code>&lt;span lang="…"&gt;</code> is measured, so the width tells us which tag the shaper picked. Only <code>locl</code> is tested; other language-sensitive features, or Apple's AAT <code>ltag</code> route, are not.
+<div class="mut">Scripts probed: <span id="script-info"></span></div>
+</div>
+
+<div class="card">
+<div class="row"><b>Tests</b> (one per line: <code>tag</code> or <code>tag|Script</code>; <code>#</code> comments)
+ <label>default script <select id="defscript"></select></label></div>
+<textarea id="input" spellcheck="false"></textarea>
+<div class="row">
+ <button id="run">Run</button>
+ <span class="mut">Presets:</span>
+ <button data-preset="cyrillic">Cyrillic locl languages</button>
+ <button data-preset="romani">Romanian / Romani</button>
+ <button data-preset="chinese">Chinese / CJK</button>
+ <button data-preset="ot">Full list (all HarfBuzz codes + registry round-trip)</button>
+ <button id="tags">Download full list as tests.txt</button>
+ <span id="status" class="mut"></span>
+</div></div>
+
+<div class="card">
+<div class="row">
+ <label>This device label <input type="text" id="label" size="52"></label>
+ <button id="export">Export this browser's results (JSON)</button>
+ <label class="btn">Import results (JSON, several allowed)<input type="file" id="import" accept=".json" multiple hidden></label>
+ <button id="csv">Export table (CSV)</button>
+</div>
+<div class="mut">Safari freezes the OS version in its user-agent, so type it into the label (e.g. “Safari 18.1 / iOS 18.1”) before exporting. Import files from the Swift tool, or from this page run on other browsers/devices, to compare OS versions side by side.</div>
+</div>
+
+<div class="card" id="fontcard">
+<div class="row"><b>Analyse a font</b>
+ <label class="btn">Choose font (.ttf / .otf)<input type="file" id="fontfile" accept=".ttf,.otf,.ttc" hidden></label>
+ <button id="fontclear">Clear</button>
+ <span class="mut"><b>Drop a font file anywhere on this box</b>, or choose one. Reads GSUB/GPOS script and language-system tags locally (nothing is uploaded) and shows which tests reach each one on each platform. The report appears below.</span></div>
+<div id="fontreport"></div>
+<div id="preview" hidden>
+ <h4>Live text check with this font</h4>
+ <div class="mut">Renders the sample under each <code>lang</code> using this browser's real shaper (Safari/iOS = Core Text; Chrome/Edge/Firefox = HarfBuzz). Compare each row with <code>und</code> (no language) to see whether language-specific forms appear, and read the predictions beside it.</div>
+ <div class="row"><textarea id="ptext" rows="2" style="height:56px" spellcheck="false"></textarea></div>
+ <div class="row">
+  <span class="mut">Samples:</span>
+  <button data-sample="Cyrl">Cyrillic</button><button data-sample="Latn">Latin</button><button data-sample="Arab">Arabic</button><button data-sample="Deva">Devanagari</button><button data-sample="Grek">Greek</button><button data-sample="Hani">Han</button>
+  <label>script <select id="pscript"></select></label>
+  <label>size <input type="range" id="psize" min="16" max="96" value="40"></label>
+ </div>
+ <div class="row"><label>lang tags <input type="text" id="plangs" size="60"></label>
+  <button id="prun">Render</button><button id="pfill">Fill from the font's language systems (HarfBuzz)</button></div>
+ <div id="previewout"></div>
+</div>
+</div>
+
+<div class="row"><label><input type="checkbox" id="diffonly"> only rows that differ</label>
+ <label>filter <input type="text" id="filter" placeholder="tag or OT tag"></label></div>
+<div id="stats" class="mut"></div>
+<div class="mut">Colours: green = same as HarfBuzz API first candidate · amber = picked a later candidate of the list · red = different / none.</div>
+<table><thead id="thead"></thead><tbody id="tbody"></tbody></table>
+<div id="probehost" aria-hidden="true"></div>
+</main>
+
+<script type="module">
+// ---- harfbuzzjs 1.6.4 (MIT), wasm inlined ----
+const wasmBytes = Uint8Array.from(atob("__WASM_B64__"), c => c.charCodeAt(0));
+__HB_MODULE__
+</script>
+<script type="module">
+const PROBE = __PROBE_JSON__;
+await new Promise(r => window.__hb ? r() : window.addEventListener('hb-ready', r, {once:true}));
+__APP_JS__
+</script>
+</body></html>

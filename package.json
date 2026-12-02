@@ -1,0 +1,7 @@
+{
+  "name": "ietf-ot-lang-probe",
+  "private": true,
+  "type": "module",
+  "description": "IETF (BCP 47) to OpenType language tag probe for HarfBuzz and Core Text",
+  "dependencies": { "harfbuzzjs": "1.6.4" }
+}
