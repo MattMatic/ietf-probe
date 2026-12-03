@@ -1,6 +1,9 @@
 # IETF → OpenType language tag probe
 
-Live page: `index.html`, one self-contained file (harfbuzzjs wasm, probe font and app are inlined; no network, nothing uploaded).
+Two builds of the same app (everything runs in your browser; nothing is uploaded):
+
+* **`index.html` + `assets/`**: the hosted version (GitHub Pages). A small page that loads the HarfBuzz wasm, probe font, probe map and app as separate files. Needs http(s); browsers block these loads from `file://`, and the page says so if you try.
+* **`ietf-probe-standalone.html`**: one self-contained file (wasm, font, probe map and app inlined, about 900 KB). Works from `file://`, AirDrop or email with no server, so it is the easy way to get the tool onto an iPhone or a locked-down machine.
 
 It answers two questions:
 
@@ -56,7 +59,7 @@ Options:
 | `--underscore` | Pass `mk_MK`-style identifiers instead of `mk-MK`, to see whether Core Text treats the separators differently. |
 | `--tag mk --script Cyrl` | Query one tag and print a readable line instead of JSON, e.g. `tag=mk script=Cyrl -> OpenType language tag: MKD [CoreText canonical: mk] Version 15.1 (Build 24B83)`. |
 
-**Use the result:** open `index.html`, click "Import results", and choose one or several JSON files (one per macOS version, or per `--underscore` run). Each becomes a column next to the HarfBuzz API and "This browser" columns. Imported files also feed the font analyser and the live preview predictions.
+**Use the result:** open the page, click "Import results", and choose one or several JSON files (one per macOS version, or per `--underscore` run). Each becomes a column next to the HarfBuzz API and "This browser" columns. Imported files also feed the font analyser and the live preview predictions.
 
 **Several macOS versions:** run the binary on each Mac (or in each macOS VM/partition). The JSON records `os`, `arch` and the date; Apple's table may differ between releases, so keep one file per version.
 
@@ -90,7 +93,9 @@ How it is read:
 
 ## Layout
 ```
-index.html            built output (GitHub Pages serves this)
+index.html            built output: hosted page (GitHub Pages serves this)
+assets/               built output: hb.js (harfbuzzjs), harfbuzz.wasm, app.js, LangProbe.ttf, probe-map.json
+ietf-probe-standalone.html   built output: the same app as ONE file, works from file://
 src/                  template.html, app.js  (edit these)
 data/                 tags.json (tags probed), LangProbe.ttf + probe-map.json (generated),
                       languagetags.snapshot.html + hb-ot-tag*.{hh,cc} (cached sources), sources.json (their dates)
@@ -106,6 +111,9 @@ pip install fonttools             # once
 python tools/gen_probe_font.py    # regenerate LangProbe.ttf + probe-map.json (~2 s)
 node tools/gen_tests.mjs          # regenerate the default test list
 node tools/selftest.mjs           # probe font vs harfbuzzjs; must report 0 mismatches
-python tools/build.py             # writes index.html
+python tools/build.py             # writes index.html + assets/ and ietf-probe-standalone.html
 ```
 `update-tags.mjs --offline` re-parses the cached snapshots. It refuses to write if the registry page parses to fewer than 600 tags (layout change). The registry changes rarely; Apple's behaviour is the part to re-measure per OS release.
+
+## Build notes
+`tools/build.py` runs the harfbuzzjs module and `src/app.js` through esbuild (`--target=safari15`), because harfbuzzjs 1.6.4 uses class static blocks (Safari 16.4+) that Safari 15 cannot parse. Safari 15 is the floor: the library uses top-level `await`. To test locally: `python3 -m http.server`, then open `http://localhost:8000/`.

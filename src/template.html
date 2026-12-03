@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>IETF → OpenType language tag probe</title>
 <style>
-@font-face{font-family:LangProbe;src:url(data:font/ttf;base64,__FONT_B64__) format("truetype")}
+@font-face{font-family:LangProbe;src:url(__FONT_SRC__) format("truetype")}
 :root{color-scheme:light dark;--bg:#fff;--fg:#1d1d1f;--mut:#6b6b70;--line:#d8d8de;--ok:#e6f4ea;--alt:#fff4d6;--bad:#fde4e4}
 @media(prefers-color-scheme:dark){:root{--bg:#161618;--fg:#ececf0;--mut:#9a9aa2;--line:#34343a;--ok:#16301f;--alt:#3a3114;--bad:#431c1c}}
 body{margin:0;font:14px/1.45 system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--fg)}
@@ -88,14 +88,5 @@ tr.scr td{background:var(--line)}.warnb{background:var(--alt);border-radius:4px;
 <div id="probehost" aria-hidden="true"></div>
 </main>
 
-<script type="module">
-// ---- harfbuzzjs 1.6.4 (MIT), wasm inlined ----
-const wasmBytes = Uint8Array.from(atob("__WASM_B64__"), c => c.charCodeAt(0));
-__HB_MODULE__
-</script>
-<script type="module">
-const PROBE = __PROBE_JSON__;
-await new Promise(r => window.__hb ? r() : window.addEventListener('hb-ready', r, {once:true}));
-__APP_JS__
-</script>
+__SCRIPTS__
 </body></html>

@@ -1,0 +1,7821 @@
+{
+ "format": "ietf-ot-probe/1",
+ "engine": "browser",
+ "label": "Safari 15.6.1 macOS 10.15.8",
+ "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_8) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6.1 Safari/605.1.15",
+ "platform": "MacIntel",
+ "hbVersion": "15.0.0",
+ "date": "2026-12-03T14:27:58.783Z",
+ "results": [
+  {
+   "tag": "aa",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "aae",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "aao",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "aaq-x-hbot-41415120",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "aat",
+   "script": "Grek",
+   "ot": null
+  },
+  {
+   "tag": "ab",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "ab-Cyrl",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "aba",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "abh",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "abq",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "abs",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "abv",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "acf",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ach-x-hbot-41434820",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "acm",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "acq",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "acr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "acw",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "acx",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "acy",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ada",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "adf",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "adp",
+   "script": "Tibt",
+   "ot": null
+  },
+  {
+   "tag": "ady-x-hbot-41445920",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "aeb",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "aec",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "af",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "afb",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "afk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "afs",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "agu",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "agw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ahg",
+   "script": "Ethi",
+   "ot": null
+  },
+  {
+   "tag": "aht",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "aig",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "aii",
+   "script": "Syrc",
+   "ot": null
+  },
+  {
+   "tag": "aio-x-hbot-41494f20",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "aiw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ajp",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "ajt",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "ak",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "akb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "aln",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "als",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "alt",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "am",
+   "script": "Ethi",
+   "ot": null
+  },
+  {
+   "tag": "amf",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "amw",
+   "script": "Syrc",
+   "ot": null
+  },
+  {
+   "tag": "an",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ang-x-hbot-414e4720",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "aoa",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "apa",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "apc",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "apd",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "apj",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "apk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "apl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "apm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "apw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ar",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "ar-EG",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "arb",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "ari",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ark",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "arn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "arq",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "ars",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "ary",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "arz",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "as",
+   "script": "Beng",
+   "ot": null
+  },
+  {
+   "tag": "ast-x-hbot-41535420",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ath",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "atj",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ats-x-hbot-41545320",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "atv",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "auj",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "auz",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "av",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "av-Cyrl",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "avl",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "avn-x-hbot-41564e20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "awa-x-hbot-41574120",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "ay",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ayc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ayh",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "ayl",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "ayn",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "ayp",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "ayr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "az",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "az-Arab",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "az-Cyrl",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "azb",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "azd",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "azj",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "azn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "azz",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ba",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "ba-Cyrl",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "bad",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bag",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bah",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bai",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bal",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "ban-x-hbot-42414e20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bar-x-hbot-42415220",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bau",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bbc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bbj",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bbp",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bbr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bbz",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bcc",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "bch",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bci",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bcl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bcq",
+   "script": "Ethi",
+   "ot": null
+  },
+  {
+   "tag": "bcr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bcr-x-hbot-42435220",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bdc-x-hbot-42444320",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bdy-x-hbot-42445920",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "be",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "bea",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "beb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bem-x-hbot-42454d20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ber",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bew",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bfl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bfq",
+   "script": "Taml",
+   "ot": null
+  },
+  {
+   "tag": "bft",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "bfu",
+   "script": "Tibt",
+   "ot": null
+  },
+  {
+   "tag": "bfy",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "bg",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "bg-BG",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "bgc-x-hbot-42474320",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "bgn",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "bgp",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "bgq",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "bgr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bhb",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "bhk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bho-x-hbot-42484f20",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "bhr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bi",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bik",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bil",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bin",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "biu",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bjj-x-hbot-424a4a20",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "bjn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bjo",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bjq",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bjs",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bjt",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bkf",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bko",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bla",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ble",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "blg",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bli",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "blk",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "bln",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "blt",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bmb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bml",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bmm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bn",
+   "script": "Beng",
+   "ot": null
+  },
+  {
+   "tag": "bo",
+   "script": "Tibt",
+   "ot": null
+  },
+  {
+   "tag": "bpd",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bpl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bpq",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bpy-x-hbot-42505920",
+   "script": "Beng",
+   "ot": null
+  },
+  {
+   "tag": "bqi",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "bqk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "br",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bra",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "brc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "brh-x-hbot-42524820",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "bri",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "brm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "brx-x-hbot-42525820",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "bs",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bsh",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "bsk-x-hbot-42534b20",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "btb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "btd",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bti",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "btj",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "btk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "btm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bto",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bts",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "btx",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "btz",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bug-x-hbot-42554720",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bum",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bve",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bvu",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bwe",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "bxk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bxo",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bxp",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bxr",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "byn",
+   "script": "Ethi",
+   "ot": null
+  },
+  {
+   "tag": "byv",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bzc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bzj",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "bzk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ca",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ca-ES",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "caa",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cac",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "caf",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cak",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cay-x-hbot-43415920",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cbg-x-hbot-43424720",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cbk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cbl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ccl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ccm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cco",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ccq",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "cdo",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "ce",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "ce-Cyrl",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "ceb-x-hbot-43454220",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cek",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cey",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cfm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cgg-x-hbot-43474720",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ch",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "chf",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "chg",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "chh",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "chj",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "chk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "chm",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "chn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "chn-x-hbot-43484e20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cho-x-hbot-43484f20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "chp",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "chq",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "chr-x-hbot-43485220",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "chy-x-hbot-43485920",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "chz",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ciw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cja-x-hbot-434a4120",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "cjm-x-hbot-434a4d20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cjy",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "cka",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ckb",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "ckn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cks",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ckt",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "ckz",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "clc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cld",
+   "script": "Syrc",
+   "ot": null
+  },
+  {
+   "tag": "cle",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "clj",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cls",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "clt",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cmi-x-hbot-434d4920",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cmn",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "cmr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cnb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cnh",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cnk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cnl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cnp",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "cnr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cnt",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cnu",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cnw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "co",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "coa",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cob",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "coo-x-hbot-434f4f20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cop-x-hbot-434f5020",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "coq",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cpa",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cpe",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cpf",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cpi",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cpx",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cqd",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cqu",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cr",
+   "script": "Cans",
+   "ot": null
+  },
+  {
+   "tag": "crh",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "cri",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "crj",
+   "script": "Cans",
+   "ot": null
+  },
+  {
+   "tag": "crk",
+   "script": "Cans",
+   "ot": null
+  },
+  {
+   "tag": "crl",
+   "script": "Cans",
+   "ot": null
+  },
+  {
+   "tag": "crm",
+   "script": "Cans",
+   "ot": null
+  },
+  {
+   "tag": "crp",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "crr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "crs",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "crt",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "crx",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cs",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "csa",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "csb-x-hbot-43534220",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "csh",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "csj",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "csl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cso",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "csp",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "csv",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "csw",
+   "script": "Cans",
+   "ot": null
+  },
+  {
+   "tag": "csy",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ctc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ctd",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cte",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ctg-x-hbot-43544720",
+   "script": "Beng",
+   "ot": null
+  },
+  {
+   "tag": "cth",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ctl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cto-x-hbot-43544f20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cts",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ctt-x-hbot-43545420",
+   "script": "Taml",
+   "ot": null
+  },
+  {
+   "tag": "ctu",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cu",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "cuc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cuk-x-hbot-43554b20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cv",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "cv-Cyrl",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "cvn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "cwd",
+   "script": "Cans",
+   "ot": null
+  },
+  {
+   "tag": "cy",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "czh",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "czo",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "czt",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "da",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "dag-x-hbot-44414720",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "dao",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "dap",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "dar-x-hbot-44415220",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "dax-x-hbot-44415820",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "dcr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "de",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "den",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "dep",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "dgo",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "dgr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "dhd",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "dhg-x-hbot-44484720",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "dhv",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "dib",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "dik",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "din",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "dip",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "diq",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "diw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "dje",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "djk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "djr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "dks",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "dng",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "dnj-x-hbot-444e4a20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "dnk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "doi",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "drh",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "dri",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "drw",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "dsb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "dty",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "dun",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "dup",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "dv",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "dwk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "dwu",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "dwy",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "dyu",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "dz",
+   "script": "Tibt",
+   "ot": null
+  },
+  {
+   "tag": "dzn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ecr",
+   "script": "Grek",
+   "ot": null
+  },
+  {
+   "tag": "ee",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "efi-x-hbot-45464920",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ekk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "eky",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "el",
+   "script": "Grek",
+   "ot": null
+  },
+  {
+   "tag": "el-polyton",
+   "script": "Grek",
+   "ot": null
+  },
+  {
+   "tag": "emk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "emp-x-hbot-454d5020",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "emy",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "en",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "enb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "enf",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "enh",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "eo",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "es",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "esg",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "esi",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "esk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "esu-x-hbot-45535520",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "et",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "eto",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "eu",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "euq",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "eve",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "evn",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "ewo",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "eyo",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "fa",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "fa-AF",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "fab",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "fan",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "far",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "fat",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "fbl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ff",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ffm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "fi",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "fil",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "fj",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "flm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "fmp",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "fng",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "fo",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "fon-x-hbot-464f4e20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "fos",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "fpe",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "fr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "frc-x-hbot-46524320",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "frp-x-hbot-46525020",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "fub",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "fuc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "fue",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "fuf",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "fuh",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "fui",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "fuq",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "fur",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "fuv",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "fy",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ga",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gaa",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gac",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gad",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gae",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gag-x-hbot-47414720",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gal",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gan",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "gar",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gar-x-hbot-47415220",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gaw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gax",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gaz",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gbm",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "gce",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gcf",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gcl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gcr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gd",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gda",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gez-x-hbot-47455a20",
+   "script": "Ethi",
+   "ot": null
+  },
+  {
+   "tag": "ggo",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gha",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "ghc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ghk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gho",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gib",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gih-x-hbot-47494820",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gil",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gju",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "gkp",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gld",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "glk-x-hbot-474c4b20",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "gmz",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gnb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gnn-x-hbot-474e4e20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gno",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "gnw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gog-x-hbot-474f4720",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gom",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "gon",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "goq",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gox",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gpe",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gro",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "grr",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "grt",
+   "script": "Beng",
+   "ot": null
+  },
+  {
+   "tag": "gru",
+   "script": "Ethi",
+   "ot": null
+  },
+  {
+   "tag": "gsw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gu",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gua",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "guc-x-hbot-47554320",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "guf-x-hbot-47554620",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gug",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gui",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "guk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gul",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gun",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "guz-x-hbot-47555a20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gv",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gwi",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "gyn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ha",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "haa",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hae",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hai",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hak",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "hal",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "har",
+   "script": "Ethi",
+   "ot": null
+  },
+  {
+   "tag": "haw-x-hbot-48415720",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hax",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hay-x-hbot-48415920",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "haz-x-hbot-48415a20",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "hbn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hca",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hdn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "he",
+   "script": "Hebr",
+   "ot": null
+  },
+  {
+   "tag": "hea",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hei-x-hbot-48454920",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hi",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "hi-Latn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hil-x-hbot-48494c20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hji",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hlt",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hma",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hmc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hmd",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hme",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hmg",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hmh",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hmi",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hmj",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hml",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hmm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hmn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hmp",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hmq",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hmr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hms",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hmw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hmy",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hmz",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hnd",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "hne",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "hnj",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hnm",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "hno",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "ho",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hoc",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "hoi",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hoj",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "hr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hra",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hrm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hsb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hsn",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "ht",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hu",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "huj",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hup",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hur-x-hbot-48555220",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hus",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hwc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "hy",
+   "script": "Armn",
+   "ot": null
+  },
+  {
+   "tag": "hyw",
+   "script": "Armn",
+   "ot": null
+  },
+  {
+   "tag": "hz",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ia",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "iba",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ibb-x-hbot-49424220",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "iby",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "icr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "id",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ida",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "idb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ie",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ig",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "igb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ihb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ii",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ijc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ije",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ijn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ijo",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ijs",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ik",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ike",
+   "script": "Cans",
+   "ot": null
+  },
+  {
+   "tag": "ikt",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ilo-x-hbot-494c4f20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "in",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ing",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "inh",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "io",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "iri",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "iru-x-hbot-49525520",
+   "script": "Taml",
+   "ot": null
+  },
+  {
+   "tag": "is",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ism",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "it",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "itz",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "iu",
+   "script": "Cans",
+   "ot": null
+  },
+  {
+   "tag": "iw",
+   "script": "Hebr",
+   "ot": null
+  },
+  {
+   "tag": "ixl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ja",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "jac",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "jak",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "jam",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "jan",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "jax",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "jbe",
+   "script": "Hebr",
+   "ot": null
+  },
+  {
+   "tag": "jbn",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "jbo-x-hbot-4a424f20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "jct-x-hbot-4a435420",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "jdt-x-hbot-4a445420",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "jgo",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ji",
+   "script": "Hebr",
+   "ot": null
+  },
+  {
+   "tag": "jii",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "jkm",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "jkp",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "jud",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "jul",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "jv",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "jvd",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "jw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ka",
+   "script": "Geor",
+   "ot": null
+  },
+  {
+   "tag": "kaa",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "kab",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kac",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kam",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kar",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kaw-x-hbot-4b415720",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kbc-x-hbot-4b424320",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kbd",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "kby",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "kca",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "kcn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kde-x-hbot-4b444520",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kdr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kdt",
+   "script": "Thai",
+   "ot": null
+  },
+  {
+   "tag": "kea",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "keb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kek",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kex",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "kfa",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kfr",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "kfx",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "kfy",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "kg",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kge",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kgf-x-hbot-4b474620",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kha",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "khb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "khk",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "khn",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "khs",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kht",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "khv",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "khw-x-hbot-4b485720",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "ki",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kis",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kiu",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kj",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kjb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kjd-x-hbot-4b4a4420",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kjh",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "kjj-x-hbot-4b4a4a20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kjp",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "kjt",
+   "script": "Thai",
+   "ot": null
+  },
+  {
+   "tag": "kjz-x-hbot-4b4a5a20",
+   "script": "Tibt",
+   "ot": null
+  },
+  {
+   "tag": "kk",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "kk-Arab",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "kkn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kkz",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "klm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kln",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "km",
+   "script": "Khmr",
+   "ot": null
+  },
+  {
+   "tag": "kmb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kmg-x-hbot-4b4d4720",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kmn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kmo",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kmr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kms",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kmv",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kmw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kmz-x-hbot-4b4d5a20",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "kn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "knc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kng",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "knj",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "knn",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "knr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ko",
+   "script": "Hang",
+   "ot": null
+  },
+  {
+   "tag": "kod",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "koh",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "koi",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "kok",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "kop",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kos-x-hbot-4b4f5320",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "koy",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "koz",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kpe",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kpl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kpp",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "kpv",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "kpy",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "kqs",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kqy",
+   "script": "Ethi",
+   "ot": null
+  },
+  {
+   "tag": "kr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "krc",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "krc-Cyrl",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "kri",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "krk",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "krl-x-hbot-4b524c20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "krm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "krn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "krt",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kru",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "ks",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "ks-Deva",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "ksh",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ksi",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ksm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kss",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ksu-x-hbot-4b535520",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "ksw",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "ktb",
+   "script": "Ethi",
+   "ot": null
+  },
+  {
+   "tag": "ktu",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ktw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ku",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ku-Arab",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "ku-Latn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kui",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kul",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kum-x-hbot-4b554d20",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "kuu",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kuw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kuy",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kv",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "kvb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kvl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kvq",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "kvr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kvt",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "kvu",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kvy",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kwk-x-hbot-4b574b20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kww",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kwy",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kxc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kxd",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kxf",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "kxk",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "kxl",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "kxu",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ky",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "ky-Cyrl",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "kyk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "kyu",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "la",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lac",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lad",
+   "script": "Hebr",
+   "ot": null
+  },
+  {
+   "tag": "lad-Hebr",
+   "script": "Hebr",
+   "ot": null
+  },
+  {
+   "tag": "lah",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "lak",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lam",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "laz",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lbe",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "lbj",
+   "script": "Tibt",
+   "ot": null
+  },
+  {
+   "tag": "lbl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lce",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lcf",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ldi",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ldk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lef-x-hbot-4c454620",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lez-x-hbot-4c455a20",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "lg",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "li",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lif",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "lij-x-hbot-4c494a20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lir",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lis-x-hbot-4c495320",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "liv-x-hbot-4c495620",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "liw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "liy",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ljp-x-hbot-4c4a5020",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lkb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lki-x-hbot-4c4b4920",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "lko",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lks",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lld",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lma",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lmb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lmn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lmo-x-hbot-4c4d4f20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lmw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ln",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lna",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lnl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lo",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lom-x-hbot-4c4f4d20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lou",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lpo-x-hbot-4c504f20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lri",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lrm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lrt",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lsb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lsm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lt",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lt-LT",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ltg",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lth",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lto",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lts",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lu",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lua-x-hbot-4c554120",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "luh",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "luo-x-hbot-4c554f20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lus",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lut-x-hbot-4c555420",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "luy",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "luz",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "lv",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lv-LV",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lvi",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lvs",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lwg",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "lzh",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "lzz",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mad-x-hbot-4d414420",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mag-x-hbot-4d414720",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "mai",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "maj",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mak",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mam",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "man",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "map",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "maw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "max",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mbf",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mbn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mbo-x-hbot-4d424f20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mch",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mcm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mcr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mct",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mde",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "mdf",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "mdr-x-hbot-4d445220",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mdy",
+   "script": "Ethi",
+   "ot": null
+  },
+  {
+   "tag": "men",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "meo",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mer-x-hbot-4d455220",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mev-x-hbot-4d455620",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mfa",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "mfb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mfe",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mfp",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mg",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mga",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mh",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mhc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mhr",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "mhv",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mi",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "min",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "miz",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mk",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "mk-MK",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "mkn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mkr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mku",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mkw-x-hbot-4d4b5720",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ml",
+   "script": "Mlym",
+   "ot": null
+  },
+  {
+   "tag": "mle",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mln",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mlq",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mlr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mmr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mn",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "mn-Cyrl",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "mn-Mong",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mnc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mnd",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mng",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mnh",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mni-x-hbot-4d4e4920",
+   "script": "Beng",
+   "ot": null
+  },
+  {
+   "tag": "mnk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mnp",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mns",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "mnw",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "mnw-th",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "mnx",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mo",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mod",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "moh-x-hbot-4d4f4820",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mok",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mol",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mop",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mor",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mos-x-hbot-4d4f5320",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mpe",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mqg",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mr",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "mr-IN",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "mrh",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mrj",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "ms",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "msc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "msh",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "msi",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mt",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mth",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mtr",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "mts",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mud",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "mui",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mun",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mup",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "muq",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mus-x-hbot-4d555320",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mvb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mve",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "mvf",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mwk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mwl-x-hbot-4d574c20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mwq",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "mwr",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "mww",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "my",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "mym",
+   "script": "Ethi",
+   "ot": null
+  },
+  {
+   "tag": "myn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "myq",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "myv",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "mzb",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "mzn-x-hbot-4d5a4e20",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "mzs",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "na",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nag",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nah",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nan",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "nap-x-hbot-4e415020",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nas",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "naz",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nch",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nci",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ncj",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ncl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ncr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ncx",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nd",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ndb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ndc-x-hbot-4e444320",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ndg",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nds-x-hbot-4e445320",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ne",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "ne-NP",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "nef",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "new-x-hbot-4e455720",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "ng",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nga-x-hbot-4e474120",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ngl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ngm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ngo",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ngr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ngr-x-hbot-4e475220",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ngu",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nhc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nhd",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nhe",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nhg",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nhi",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nhk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nhm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nhn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nhp",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nhq",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nht",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nhv",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nhw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nhx",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nhy",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nhz",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "niq",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nis",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "niu-x-hbot-4e495520",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "niv",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "njt",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "njz",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nko",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nkx",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nl-NL",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nla",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nle",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nln",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nlv",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nnh",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nnz",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "no",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nod",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "noe-x-hbot-4e4f4520",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "nog-x-hbot-4e4f4720",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "nop-x-hbot-4e4f5020",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nov-x-hbot-4e4f5620",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "npi",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "npl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nqo",
+   "script": "Nkoo",
+   "ot": null
+  },
+  {
+   "tag": "nr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nsk",
+   "script": "Cans",
+   "ot": null
+  },
+  {
+   "tag": "nsm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nso-x-hbot-4e534f20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nsu",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nto",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nue",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nuk-x-hbot-4e554b20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nuu",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nuz",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nv",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nwe",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ny",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nyd",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nym-x-hbot-4e594d20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nyn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "nza-x-hbot-4e5a4120",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "oc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "oj",
+   "script": "Cans",
+   "ot": null
+  },
+  {
+   "tag": "ojc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ojg",
+   "script": "Cans",
+   "ot": null
+  },
+  {
+   "tag": "ojs",
+   "script": "Cans",
+   "ot": null
+  },
+  {
+   "tag": "ojw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "okd",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "oki",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "okm",
+   "script": "Hang",
+   "ot": null
+  },
+  {
+   "tag": "okr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "om",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "one-x-hbot-4f4e4520",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ono-x-hbot-4f4e4f20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "onx",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "oor",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "or",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "orc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "orn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "oro",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "orr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ors",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ory",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "os",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "os-Cyrl",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "otw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "oua",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pa",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pa-Arab",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "paa",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pag-x-hbot-50414720",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pal",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pam-x-hbot-50414d20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pap",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pas",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pau-x-hbot-50415520",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pbt",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "pbu",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "pcc-x-hbot-50434320",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pcd-x-hbot-50434420",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pce",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "pck",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pcm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pdc-x-hbot-50444320",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pdu",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pea",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pel",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pes",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "pey",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pga",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "phk-x-hbot-50484b20",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "pi",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pih",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pil",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pis",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pkh",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pko",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pl-PL",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "plg",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "plk",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "pll",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "pln",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "plp",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "plt",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pml",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pms-x-hbot-504d5320",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pmy",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pnb-x-hbot-504e4220",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "poc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "poh",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pon-x-hbot-504f4e20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pov",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ppa",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "pre",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pro",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "prp",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "prs",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "ps",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "pse",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pst",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "pt",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pub",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "puz",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "pwo",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "pww",
+   "script": "Thai",
+   "ot": null
+  },
+  {
+   "tag": "qu",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qub",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "quc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qud",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "quf",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qug",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "quh",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "quk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qul",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qum",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qup",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qur",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qus",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "quv",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "quw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qux",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "quy",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qva",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qvc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qve",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qvh",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qvi",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qvj",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qvl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qvm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qvn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qvo",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qvp",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qvs",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qvw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qvz",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qwa",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qwc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qwh",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qws",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qwt",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qxa",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qxc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qxh",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qxl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qxn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qxo",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qxp",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qxr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qxt",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qxu",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "qxw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "rag",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "raj",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "ral",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "rar-x-hbot-52415220",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "rbb",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "rbl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "rcf",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "rej-x-hbot-52454a20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "rhg-x-hbot-52484720",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ria-x-hbot-52494120",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "rif",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "rit-x-hbot-52495420",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "rki",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "rkw-x-hbot-524b5720",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "rm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "rmc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "rmf",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "rml",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "rmn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "rmo",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "rms",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "rmw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "rmy",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "rmy-Cyrl",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "rmy-Latn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "rmz",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "rn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ro",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ro-MD",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ro-RO",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ro-md",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "rom",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "rom-Cyrl",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "rom-Latn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "rop",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "rtc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "rtm-x-hbot-52544d20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ru",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "rue",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "rup-x-hbot-52555020",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "rw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "rwr",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "sa",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "sad",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sah",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "sah-Cyrl",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "sam",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sas-x-hbot-53415320",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sat-x-hbot-53415420",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "say",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "scf",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sch",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sci",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sck",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "scn-x-hbot-53434e20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sco-x-hbot-53434f20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "scs",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sd",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "sd-Deva",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "sdc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sdh",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "sdn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sds",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "se",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "see-x-hbot-53454520",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "seh",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sek",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sel-x-hbot-53454c20",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "sez",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sfm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sg",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sga",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sgc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sgo",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sgs-x-hbot-53475320",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sgw",
+   "script": "Ethi",
+   "ot": null
+  },
+  {
+   "tag": "sh",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "shi",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "shl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "shn-x-hbot-53484e20",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "shu",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "shy",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "si",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sib",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sid-x-hbot-53494420",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sig",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "siz",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "sja-x-hbot-534a4120",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sjc",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "sjd",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "sje-x-hbot-534a4520",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sjo",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sjs",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sju-x-hbot-534a5520",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "skg",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "skr",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "sks",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "skw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sky",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sla",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sma",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "smd",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "smj",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sml",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "smn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sms",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "smt",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "snb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "snh",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "snk-x-hbot-534e4b20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "so",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sog",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sop-x-hbot-534f5020",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "spv",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "spy",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sq",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sr",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "sr-Cyrl",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "sr-Cyrl-RS",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "sr-Latn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "srb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "src",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "srk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "srm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "srn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sro",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "srr-x-hbot-53525220",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "srs",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ss",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ssh",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "ssl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ssm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "st",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sta",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "stq-x-hbot-53545120",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "str-x-hbot-53545220",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "stv",
+   "script": "Ethi",
+   "ot": null
+  },
+  {
+   "tag": "su",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "suk-x-hbot-53554b20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "suq",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sur",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sv",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sv-FI",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sva-x-hbot-53564120",
+   "script": "Geor",
+   "ot": null
+  },
+  {
+   "tag": "svc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sve",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "sw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "swb",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "swc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "swh",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "swk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "swn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "swv",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "sxu-x-hbot-53585520",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "syc",
+   "script": "Syrc",
+   "ot": null
+  },
+  {
+   "tag": "syl-x-hbot-53594c20",
+   "script": "Beng",
+   "ot": null
+  },
+  {
+   "tag": "syr",
+   "script": "Syrc",
+   "ot": null
+  },
+  {
+   "tag": "szl-x-hbot-535a4c20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ta",
+   "script": "Taml",
+   "ot": null
+  },
+  {
+   "tag": "taa",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tab-x-hbot-54414220",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "taj",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "taq",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tas",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tau",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tbv-x-hbot-54425620",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tcb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tce",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tch",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tcp",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tcs",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tcy",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tcz",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tdc-x-hbot-54444320",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tdd-x-hbot-54444420",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tdx",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "te",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tec",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tem",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tet-x-hbot-54455420",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tez",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tfn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tg",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "tg-Cyrl",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "tgh",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tgj",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tgn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tgr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tgx",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tgy",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "th",
+   "script": "Thai",
+   "ot": null
+  },
+  {
+   "tag": "thp-x-hbot-54485020",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tht",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "thv",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "thz",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ti",
+   "script": "Ethi",
+   "ot": null
+  },
+  {
+   "tag": "tia",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tig",
+   "script": "Ethi",
+   "ot": null
+  },
+  {
+   "tag": "tiv-x-hbot-54495620",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tjl-x-hbot-544a4c20",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "tjo",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "tk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tkg",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tkm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tli-x-hbot-544c4920",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tly-x-hbot-544c5920",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tmg",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tmh",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tmn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tmw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tna",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tne",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tnf",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "tng",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "to",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tod",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "toi",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "toj",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tol",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tor",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tpi",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tr-TR",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "trf",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "trk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tru",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ts",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tsg",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tsj-x-hbot-54534a20",
+   "script": "Tibt",
+   "ot": null
+  },
+  {
+   "tag": "tt",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "tt-Cyrl",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "ttc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ttm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ttq",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tua",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tul",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tum-x-hbot-54554d20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tus-x-hbot-54555320",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tuu",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tuv",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tuy",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tvl-x-hbot-54564c20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tvy",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "txc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "txy",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ty",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tyv",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "tyz-x-hbot-54595a20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tzh",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tzj",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tzm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "tzo",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ubl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "udi-x-hbot-55444920",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "udm-x-hbot-55444d20",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "ug",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "uk",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "uki",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "uln",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "umb-x-hbot-554d4220",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "und-fonipa",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "und-fonnapa",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "und-fonupa",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "und-geok",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "und-syre",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "und-syrj",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "und-syrn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "unr",
+   "script": "Beng",
+   "ot": null
+  },
+  {
+   "tag": "ur",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "ur-IN",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "urk",
+   "script": "Thai",
+   "ot": null
+  },
+  {
+   "tag": "usp",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "uz",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "uz-Cyrl",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "uzn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "uzs",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "vap",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ve",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "vec-x-hbot-56454320",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "vi",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "vi-VN",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "vic",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "vit",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "vkk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "vkp",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "vkt",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "vls",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "vmw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "vo",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "vro",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "vsn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "wa",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "wag",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "war-x-hbot-57415220",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "wbl-x-hbot-57424c20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "wbm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "wbr",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "wci-x-hbot-57434920",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "wdt",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "wea",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "wes",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "weu",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "wlc",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "wle",
+   "script": "Ethi",
+   "ot": null
+  },
+  {
+   "tag": "wlk",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "wni",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "wo",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "wry",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "wsg",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "wtm-x-hbot-57544d20",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "wuu",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "wya",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "wyn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "xal",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "xan",
+   "script": "Ethi",
+   "ot": null
+  },
+  {
+   "tag": "xbd",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "xh",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "xjb-x-hbot-584a4220",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "xkf-x-hbot-584b4620",
+   "script": "Tibt",
+   "ot": null
+  },
+  {
+   "tag": "xmg",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "xmm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "xmv",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "xmw",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "xnj",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "xnq",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "xnr",
+   "script": "Deva",
+   "ot": null
+  },
+  {
+   "tag": "xog-x-hbot-584f4720",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "xpe",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "xsl",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "xst",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "xub-x-hbot-58554220",
+   "script": "Taml",
+   "ot": null
+  },
+  {
+   "tag": "xuj-x-hbot-58554a20",
+   "script": "Taml",
+   "ot": null
+  },
+  {
+   "tag": "xup",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "xwo",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "yaj",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "yak",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "yao-x-hbot-59414f20",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "yap-x-hbot-59415020",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "yba",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ybb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ybd",
+   "script": "Mymr",
+   "ot": null
+  },
+  {
+   "tag": "ycr",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ydd",
+   "script": "Hebr",
+   "ot": null
+  },
+  {
+   "tag": "ygp-x-hbot-59475020",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "yi",
+   "script": "Hebr",
+   "ot": null
+  },
+  {
+   "tag": "yi-Hebr",
+   "script": "Hebr",
+   "ot": null
+  },
+  {
+   "tag": "yic-x-hbot-59494320",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "yih",
+   "script": "Hebr",
+   "ot": null
+  },
+  {
+   "tag": "yim",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "yna-x-hbot-594e4120",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "yo",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "yos",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "yua",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "yue",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "yuf-x-hbot-59554620",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "ywq-x-hbot-59575120",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "za",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "zch",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "zdj",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "zea-x-hbot-5a454120",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "zeh",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "zen",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "zgb",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "zgh",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "zgm",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "zgn",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "zh",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "zh-Hans-CN",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "zh-Hant-HK",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "zh-Hant-MO",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "zh-Hant-TW",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "zh-hans",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "zh-hant",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "zh-hk",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "zh-mo",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "zhd",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "zhn",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "zhp-x-hbot-5a485020",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "zkb",
+   "script": "Cyrl",
+   "ot": null
+  },
+  {
+   "tag": "zlj",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "zlm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "zln",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "zlq",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "zmi",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "zmz",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "znd",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "zne",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "zom",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "zqe",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "zsm",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "zu",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "zum",
+   "script": "Arab",
+   "ot": null
+  },
+  {
+   "tag": "zyb",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "zyg",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "zyj",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "zyn",
+   "script": "Hani",
+   "ot": null
+  },
+  {
+   "tag": "zyp",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "zza",
+   "script": "Latn",
+   "ot": null
+  },
+  {
+   "tag": "zzj",
+   "script": "Hani",
+   "ot": null
+  }
+ ]
+}
